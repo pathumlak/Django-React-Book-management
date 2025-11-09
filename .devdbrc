@@ -1,0 +1,6 @@
+[
+  {
+    "type": "sqlite",
+    "path": "d:\\django with react\\db.sqlite3"
+  }
+]
